@@ -40,6 +40,7 @@ A curated list of AI agents, agent tools, MCP servers, and agentic technology re
 - [Plandex](https://plandex.ai/) - Open source AI coding agent designed for large projects and real world tasks.
 - [Playwright](https://azure.microsoft.com/en-us/products/playwright-testing) - Web automation and testing framework, very useful for agentic engineering workflows for correctin UI-based errors in web applications.
 - [Qwen3-Coder-Next](https://github.com/QwenLM/Qwen3-Coder) - Coding-focused AI model built on top of Qwen3-Next-80B-A3B-Base for code generation and programming tasks.
+- [ReMynd MCP](https://github.com/move37-com/remynd-mcp) - MCP server for ReMynd — gives Claude Code, Codex, or any MCP agent access to local photographic memory stored on your computer by default.
 - [roundtable](https://askbud.ai/roundtable) - Zero-configuration MCP server that unifies multiple AI coding assistants (Codex, Claude Code, Cursor, Gemini) through intelligent auto-discovery and standardized interface.
 - [SAMTok](https://huggingface.co/spaces/insomnia7/SAMTok) - Unified mask-token interface for MLLMs (Multimodal Large Language Models), enabling better integration between vision and language models through standardized masking tokens.
 - [SWE-agent](https://swe-agent.com/latest/) - AI agent that automatically fixes GitHub issues using your LM of choice.
